@@ -25,6 +25,7 @@
 
         git config --global https.proxy https://xxx.xxx.xxx.xxx:8118
         git config --global http.proxy http://xxx.xxx.xxx.xxx:8118 
+        git config --global core.gitProxy socks5://localhost:1080
 
 5. 取消github代理设置
   
